@@ -19,9 +19,9 @@ I want to pursue software engineering, explore AI/ML more deeply, and build proj
 
 ### Find me around the internet
 
-- 🌐 Portfolio: [devanshgoel.vercel.app](https://devanshgoel.vercel.app)
+- 🌐 Portfolio: [devanshgoel.me](https://devanshgoel.me)
 - 💼 LinkedIn: [devansh-goel09](https://www.linkedin.com/in/devansh-goel09/)
-- 📧 Email: [devanshgoel5609@gmail.com](mailto:devanshgoel5609@gmail.com)
+- 📧 Email: [devanshg5609@gmail.com](mailto:devanshg5609@gmail.com)
 
 ---
 
